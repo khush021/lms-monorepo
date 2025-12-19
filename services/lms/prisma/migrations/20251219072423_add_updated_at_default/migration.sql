@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "lms_users" ALTER COLUMN "updatedAt" SET DEFAULT CURRENT_TIMESTAMP;
